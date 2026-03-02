@@ -6,8 +6,10 @@ import { ArrowRight, CheckCircle2, ShieldCheck } from "lucide-react";
 import Link from "next/link";
 import { Button } from "../../../components/ui/button";
 import Container from "../../../components/ui/container";
+import { useTranslations } from "next-intl";
 
 const Hero = () => {
+  const t = useTranslations("HomePage");
   const containerVars = {
     initial: { opacity: 0 },
     animate: {
@@ -55,6 +57,7 @@ const Hero = () => {
           >
             <ShieldCheck className="size-6" />
             <span>Swiss Standard Insurance Checking</span>
+            <h1>{t("title")}</h1>;
           </motion.div>
 
           {/* Heading Word-by-Word */}
